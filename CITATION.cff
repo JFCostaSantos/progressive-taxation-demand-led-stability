@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the associated journal article and this code repository."
+title: "MATLAB replication code for Can Progressive Taxation Be Expansionary? Earnings Inequality, Fiscal Composition, and Demand-Led Stability"
+type: software
+authors:
+  - family-names: "Costa Santos"
+    given-names: "Júlio Fernando"
+  - family-names: "da Silva Sanches"
+    given-names: "Marina"
+repository-code: "https://github.com/JFCostaSantos/progressive-taxation-demand-led-stability"

@@ -1,0 +1,10 @@
+R1 regression maximum difference: 3.3306690738755e-16
+Jacobian maximum difference: 2.3028003115488e-11
+D1 admissible roots: 1
+D1 unique admissible: 1
+Four-channel sum/finite-diff check: 1
+Tax-only stable intervals on scanned [0,1] domain:
+  (0.284556306034, 1)
+Switch to D0: last t=55.7046222245, event=employment=1
+Maintain D1: last t=100, event=none
+Freeze D1 tax level: last t=100, event=none

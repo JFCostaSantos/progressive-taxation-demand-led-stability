@@ -1,0 +1,16 @@
+# MATLAB temporary files
+*.asv
+*.autosave
+*.m~
+*.swp
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Generated results (validated reference snapshots are tracked separately)
+outputs_R3/
+outputs_final_figures/
+
+# Local editor settings
+.vscode/
+.idea/
